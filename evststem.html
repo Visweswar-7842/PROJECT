@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: rgb(18, 18, 18);
+      }
+      .nav {
+        width: 100vw;
+        height: 100vh;
+        background-image: url(assects/telsa.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: black;
+      }
+
+      .telsa {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr 1fr 2fr 1fr;
+        justify-content: center;
+        align-items: center;
+        width: 95vw;
+        height: 10vh;
+        padding-left: 5vw;
+        font-size: 20px;
+        color: white;
+      }
+      button {
+        width: 7vw;
+        height: 5vh;
+        background-color: rgb(16, 192, 227);
+        border: none;
+        border-radius: 5px;
+      }
+      .quicklinks:hover {
+        color: red;
+      }
+      #a {
+        width: 12vw;
+        height: 5vh;
+        border-radius: 20px;
+        background-color: rgb(43, 37, 37);
+        color: aqua;
+        border: none;
+      }
+      #a:hover {
+        background-color: rgb(53, 53, 53);
+        color: white;
+      }
+      .text {
+        margin-top: 11vh;
+        width: 100vw;
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: space-around;
+        text-transform: uppercase;
+        padding-left: 4vw;
+        font-size: 5vh;
+        color: white;
+        gap: 5vh;
+      }
+      h5 {
+        font-size: 3vh;
+        text-transform: none;
+      }
+      .end {
+        width: 100vw;
+        height: 20vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: end;
+        color: dodgerblue;
+        font-size: 6vh;
+        text-transform: none;
+      }
+      img {
+        width: 40vw;
+        height: 45vh;
+        float: right;
+        margin-right: 100px;
+        background-color: rgb(83, 81, 81);
+        border-radius: 10px;
+        margin-top: 150px;
+      }
+      .card {
+        width: 100vw;
+        height: 75vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+        background-color: rgb(22, 22, 22);
+      }
+      .card1 {
+        width: 100vw;
+        height: 100vh;
+        margin-left: 100px;
+        padding: 15px;
+        color: white;
+        text-align: justify;
+        margin-top: 200px;
+      }
+      .button1 {
+        display: flex;
+        justify-content: space-between;
+        gap: 2vw;
+        width: 20vw;
+        height: 5vh;
+        border: none;
+        border-radius: 5px;
+      }
+      #b {
+        width: 9vw;
+        height: 6vh;
+        background-color: rgba(228, 220, 220, 0.459);
+        color: white;
+        font-size: 1.3vw;
+        font-weight: bold;
+      }
+      #c {
+        width: 7vw;
+        height: 5vh;
+        background-color: rgb(16, 192, 227);
+        border: none;
+        border-radius: 5px;
+      }
+      #d {
+        width: 15vw;
+        height: 5vh;
+        background-color: rgb(39, 39, 40);
+        border: none;
+        border-radius: 20px;
+        color: rgb(14, 73, 168);
+        font-size: 15px;
+      }
+      .card > .card1 > .image > h1 {
+        font-size: 3.5vw;
+        text-transform: uppercase;
+      }
+      #f {
+        width: 9vw;
+        height: 7vh;
+        border: 1px solid white;
+        background-color: rgb(22, 22, 22);
+        color: white;
+        font-size: 15px;
+      }
+      .card2 {
+        width: 100vw;
+        height: 75vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-top: 5vh;
+        background-color: rgb(18, 18, 18);
+      }
+      .card2 > .image1 {
+        background-image: url(assects/image1\ \(2\).png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 45vw;
+        height: 70vh;
+        margin-left: 4vw;
+        padding: 2vh;
+      }
+      .card2 > .image1 > .text1 {
+        display: flex;
+        flex-direction: column;
+        margin-top: 50vh;
+        margin-left: 1vw;
+        gap: 1vh;
+      }
+      .card2 > .image1 > .text1 h5 {
+        color: rgb(14, 92, 219);
+        text-transform: uppercase;
+      }
+      .card2 > .image1 > .text1 h1 {
+        text-transform: uppercase;
+        color: white;
+        font-size: 40px;
+      }
+      .card2 > .image1 > .text1 h6 {
+        font-size: 20px;
+        color: white;
+      }
+      .card2 > .image2 {
+        width: 50vw;
+        height: 100vh;
+      }
+      .card2 > .image2 {
+        background-image: url(assects/image2\ \(1\).png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 45vw;
+        height: 70vh;
+        margin-left: 6vw;
+        padding: 2vh;
+      }
+      .card2 > .image2 > .text2 {
+        display: flex;
+        flex-direction: column;
+        margin-top: 50vh;
+        margin-left: 1vw;
+        gap: 1vh;
+      }
+      .card2 > .image2 > .text2 h5 {
+        color: rgb(14, 92, 219);
+        text-transform: uppercase;
+      }
+      .card2 > .image2 > .text2 h1 {
+        text-transform: uppercase;
+        color: white;
+        font-size: 40px;
+      }
+      .card2 > .image2 > .text2 h6 {
+        font-size: 20px;
+        color: white;
+      }
+      .contact {
+        width: 100vw;
+        height: 20vh;
+
+        display: flex;
+        justify-content: center;
+        margin-top: 3vh;
+      }
+      .contact h1 {
+        text-transform: uppercase;
+        color: white;
+        font-size: 40px;
+      }
+      .contact1 > .every2 {
+        width: 22vw;
+        height: 25vh;
+        background-color: rgba(32, 31, 31, 0.96);
+        border: 2px solid rgb(21, 20, 20);
+        color: white;
+        padding: 3.5vh;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .contact1 > .every2 > h5 {
+        text-transform: uppercase;
+        font-size: 2vh;
+      }
+      .contact1 {
+        width: 100vw;
+        height: 30vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin-left: 2vw;
+      }
+      .contact2 {
+        width: 100vw;
+        height: 100vh;
+      }
+      .contact2 > .font {
+        width: 100vw;
+        height: 30vh;
+      }
+      .contact2 > .font > h1 {
+        margin-left: 3vw;
+        text-transform: uppercase;
+        color: white;
+        font-size: 3.2vw;
+      }
+      .contact2 > .font > h3 {
+        color: white;
+        margin-left: 3vw;
+        font-size: 2.5vh;
+      }
+      .contact2 > .font1 {
+        width: 80vw;
+        height: 65vh;
+        background-image: url(assects/image.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin-left: 10vw;
+        border: 2px solid rgb(63, 62, 62);
+        border-radius: 10px;
+        color: white;
+      }
+      .contact2 > .font1 > .text3 {
+        margin-top: 15vh;
+        padding: 2vw;
+      }
+      .contact2 > .font1 > .text3 > h5 {
+        color: rgb(16, 198, 198);
+        text-transform: uppercase;
+        font-size: 2.2vh;
+      }
+      .contact2 > .font1 > .text3 > h1 {
+        text-transform: uppercase;
+      }
+      .contact2 > .font1 > .text3 > h6 {
+        color: white;
+        font-size: 2.5vh;
+      }
+      .contact2 > .font1 > .text3 > button {
+        width: 13vw;
+        height: 6vh;
+        background-color: rgba(5, 237, 237, 0.292);
+        color: white;
+        border-radius: 5px;
+      }
+      .footer {
+        width: 100vw;
+        height: 100vh;
+      }
+      .footer > .footer1 {
+        width: 100vw;
+        height: 40vh;
+      }
+      .footer1 > .text4 {
+        text-align: center;
+        text-transform: uppercase;
+        color: white;
+      }
+      .footer1 > .text5 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin-top: 5vh;
+      }
+      .footer1 > .text5 > .text6 {
+        width: 20vw;
+        height: 15vh;
+        border: 2px solid black;
+        color: white;
+        margin-left: 3vw;
+      }
+      .footer1 > .text5 > .text6 > h1,
+      h4 {
+        text-align: center;
+        padding: 1vh;
+      }
+      .footer > .footer2 {
+        width: 100vw;
+        height: 60vh;
+        background-color: rgba(60, 58, 58, 0.438);
+      }
+      .footer > .footer2 .text7 {
+        font-size: 3vh;
+        color: white;
+        margin-left: 5vw;
+      }
+      .footer > .footer2 .text7 > ul,
+      li {
+        list-style-type: none;
+        margin-top: 3vh;
+        margin-left: 6vw;
+      }
+      .footer > .footer2 .text7 > .text8 {
+        display: flex;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="nav">
+      <div class="telsa">
+        <div class="quicklinks child0"><h1>TESLA</h1></div>
+        <div class="quicklinks child1">Models</div>
+        <div class="quicklinks child2">Technology</div>
+        <div class="quicklinks child3">Design</div>
+        <div class="quicklinks child4">Buy</div>
+        <div class="quicklinks child5">Support</div>
+        <div class="quicklinks child6"><button>Test Drive</button></div>
+      </div>
+      <div class="text">
+        <button id="a">NEW ELECTRIC EDITION</button>
+        <h2>
+          made for future <br />
+          born to last.
+          <br />
+        </h2>
+        <h5>
+          Experience the next generation of electric modility with cutting-
+          <br />
+          edge technology and sustainable innovation designed for the <br />
+          modern driver .
+        </h5>
+        <div class="button1">
+          <button id="c">Explore E5 ➔</button
+          ><button id="b">watch video</button>
+        </div>
+        <div class="end">
+          <div class="end">620km <br />max range</div>
+          <div class="end">3.8s<br />0-100 km/h</div>
+          <div class="end">450kw<br />peak power</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card1">
+        <div class="image">
+          <img src="assects/white-tesla.webp" alt="error" />
+          <button id="d">DESIGN PHILOSOPHY</button> <br />
+          <br />
+          <h1>smart interaction <br />controls at your <br />fingerprints.</h1>
+          <br />
+          <br />
+          <h5>
+            Experience intuitive control with our advanced touchscreen <br />
+            interface and voice-activated AI assistant that understands <br />
+            your every command.
+          </h5>
+          <br />
+          <br />
+          <button id="f">Learn More ➔</button>
+        </div>
+      </div>
+    </div>
+    <div class="card2">
+      <div class="image1">
+        <div class="text1">
+          <h5>battery technology</h5>
+          <h1>intelligent power system</h1>
+          <h6>Advanced lithium-ion battery with smart thermal management</h6>
+        </div>
+      </div>
+      <div class="image2">
+        <div class="text2">
+          <h5>digital experience</h5>
+          <h1>immersive cockpit display</h1>
+          <h6>15.6" curver OLED display with AR navigation</h6>
+        </div>
+      </div>
+    </div>
+    <div class="contact">
+      <div class="every">
+        <h1>
+          &nbsp; smart innovations crafted <br />
+          for every drive of the future
+        </h1>
+      </div>
+    </div>
+    <div class="contact1">
+      <div class="every2">
+        <h5>super long endurance</h5>
+        <h1>620km</h1>
+        <h5>nedc comprehensive cruising</h5>
+      </div>
+      <div class="every2">
+        <h5>wireless charging</h5>
+        <h1>55kw</h1>
+        <h5>fast wireless charging system</h5>
+      </div>
+      <div class="every2">
+        <h5>acceleration</h5>
+        <h1>3.8s</h1>
+        <h5>0-100km/h acceleration time</h5>
+      </div>
+      <div class="every2">
+        <h5>intelligent system</h5>
+        <h1>l2+</h1>
+        <h5>advanced autonomus driving</h5>
+      </div>
+    </div>
+    <div class="contact2">
+      <div class="font">
+        <h1>
+          step into a new era drive <br />
+          with purpose and energy.
+        </h1>
+        <br />
+        <h3>
+          Every curve,every line,evry details has been meticulously crafted to
+          create a <br />
+          haramonious blend of performance,efficiency,and aesthetic excellence.
+        </h3>
+      </div>
+      <div class="font1">
+        <div class="text3">
+          <h5>aerodynamic desion</h5>
+          <br />
+          <h1>precision engineering <br />meets artidtic vision.</h1>
+          <br />
+          <h6>
+            20-inch alloy wheels with low-drag aerodynamic design reduce air
+            <br />
+            reistance by 15% while maintaining exceptional aesthetic appeal.
+          </h6>
+          <br />
+          <button>Explore Design Details</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="footer1">
+        <div class="text4">
+          <h1>included with every <br />purchase</h1>
+        </div>
+        <div class="text5">
+          <div class="text6">
+            <h1>8 Years</h1>
+            <h4>Battery Warranty</h4>
+          </div>
+          <div class="text6">
+            <h1>Free</h1>
+            <h4>1 Year Unlimited Charging</h4>
+          </div>
+          <div class="text6">
+            <h1>24/7</h1>
+            <h4>Roadside Assistance</h4>
+          </div>
+          <div class="text6">
+            <h1>OTA</h1>
+            <h4>Free Software Updates</h4>
+          </div>
+        </div>
+      </div>
+      <div class="footer2">
+        <div class="text7">
+          <h1>TELSA</h1>
+          <h5>
+            Pioneering the future of sustainable mobility <br />
+            with innovative electric vehicles.
+          </h5>
+          <div class="text8">
+            <ul>
+              <li><h1>Models</h1></li>
+              <li>E5 Standard</li>
+              <li>E5 Premium</li>
+              <li>E5 Performance</li>
+              <li>Compare Models</li>
+            </ul>
+            <div class="text8">
+              <ul>
+                <li><h1>Shopping</h1></li>
+                <li>Configure</li>
+                <li>Text Drive</li>
+                <li>Trade-in</li>
+                <li>Financing</li>
+              </ul>
+            </div>
+            <div class="text8">
+              <ul>
+                <li><h1>Support</h1></li>
+                <li>Owner's Manual</li>
+                <li>Service Centers</li>
+                <li>Charging Map</li>
+                <li>Contact Us</li>
+              </ul>
+            </div>
+            <div class="text8">
+              <ul>
+                <li><h1>Company</h1></li>
+                <li>About Chery</li>
+                <li>Careers</li>
+                <li>News</li>
+                <li>Investors</li>
+              </ul>
+            </div>
+            <div class="text8">
+              <ul>
+                <li><h1>Legal</h1></li>
+                <li>Privacy Policy</li>
+                <li>Terms Of Use</li>
+                <li>Cookie Policy</li>
+                <li>Accessibility</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
