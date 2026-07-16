@@ -40,6 +40,10 @@
         border: none;
         border-radius: 5px;
       }
+      button:hover {
+        color: rgb(35, 218, 154);
+        background-color: rgba(30, 9, 123, 0.637);
+      }
       .quicklinks:hover {
         color: red;
       }
@@ -127,6 +131,10 @@
         font-size: 1.3vw;
         font-weight: bold;
       }
+      #b:hover {
+        color: rgba(255, 255, 255, 0.836);
+        background-color: rgba(0, 0, 0, 0.286);
+      }
       #c {
         width: 7vw;
         height: 5vh;
@@ -143,6 +151,10 @@
         color: rgb(14, 73, 168);
         font-size: 15px;
       }
+      #d:hover {
+        color: red;
+        background-color: rgba(0, 255, 255, 0.273);
+      }
       .card > .card1 > .image > h1 {
         font-size: 3.5vw;
         text-transform: uppercase;
@@ -154,6 +166,10 @@
         background-color: rgb(22, 22, 22);
         color: white;
         font-size: 15px;
+      }
+      #f:hover {
+        color: rgba(0, 0, 0, 0.812);
+        background-color: rgba(245, 245, 245, 0.57);
       }
       .card2 {
         width: 100vw;
@@ -365,7 +381,9 @@
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
       }
     </style>
+    <link id="abc" rel="stylesheet" href="light.css" />
   </head>
+
   <body>
     <div class="nav">
       <div class="telsa">
@@ -375,7 +393,12 @@
         <div class="quicklinks child3">Design</div>
         <div class="quicklinks child4">Buy</div>
         <div class="quicklinks child5">Support</div>
-        <div class="quicklinks child6"><button>Test Drive</button></div>
+        <div class="quicklinks child6">
+          <button id="w">Test Drive</button>
+          <br />
+          <br />
+          <button onclick="Theme()">Theme</button>
+        </div>
       </div>
       <div class="text">
         <button id="a">NEW ELECTRIC EDITION</button>
@@ -575,5 +598,6 @@
         </div>
       </div>
     </div>
+    <script src="project.js"></script>
   </body>
 </html>
